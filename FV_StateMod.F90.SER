@@ -1887,7 +1887,7 @@ subroutine FV_Run (STATE, EXPORT, CLOCK, GC, PLE0, RC)
       !$ser data dudt_rf=u_dt
       !$ser data dvdt_rf=v_dt
       !$ser data dwdt_rf=w_dt
-      !$ser data dtdt_rf=d_dt
+      !$ser data dtdt_rf=t_dt
       !$ser data ps=FV_Atm(1)%ps
       !$ser data pe=FV_Atm(1)%pe
       !$ser data pk=FV_Atm(1)%pk
