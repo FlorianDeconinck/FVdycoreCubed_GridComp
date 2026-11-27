@@ -1845,6 +1845,7 @@ subroutine FV_Run (STATE, EXPORT, CLOCK, GC, PLE0, RC)
       !$ser data peln=FV_Atm(1)%peln
       !$ser data pkz=FV_Atm(1)%pkz
       !$ser data phis=FV_Atm(1)%phis
+      !$ser data varflt=FV_ATm(1)%varflt
       !$ser data q_con=FV_Atm(1)%q_con
       !$ser data omga=FV_Atm(1)%omga
       !$ser data ua=FV_Atm(1)%ua
@@ -1878,24 +1879,29 @@ subroutine FV_Run (STATE, EXPORT, CLOCK, GC, PLE0, RC)
       !$ser data u=FV_Atm(1)%u
       !$ser data v=FV_Atm(1)%v
       !$ser data w=FV_Atm(1)%w
-      !$ser data delz=FV_Atm(1)%delz
       !$ser data pt=FV_Atm(1)%pt
       !$ser data delp=FV_Atm(1)%delp
       !$ser data tracers=FV_Atm(1)%q(:,:,:,:)
+      !$ser data delz=FV_Atm(1)%delz
+      !$ser data diss_estd=FV_Atm(1)%diss_est
+      !$ser data dudt_rf=u_dt
+      !$ser data dvdt_rf=v_dt
+      !$ser data dwdt_rf=w_dt
+      !$ser data dtdt_rf=d_dt
       !$ser data ps=FV_Atm(1)%ps
       !$ser data pe=FV_Atm(1)%pe
       !$ser data pk=FV_Atm(1)%pk
       !$ser data peln=FV_Atm(1)%peln
       !$ser data pkz=FV_Atm(1)%pkz
-      !$ser data phis=FV_Atm(1)%phis
       !$ser data q_con=FV_Atm(1)%q_con
+      !$ser data phis=FV_Atm(1)%phis
+      !$ser data varflt=FV_ATm(1)%varflt
       !$ser data omga=FV_Atm(1)%omga
-      !$ser data ua=FV_Atm(1)%ua
-      !$ser data va=FV_Atm(1)%va
       !$ser data uc=FV_Atm(1)%uc
       !$ser data vc=FV_Atm(1)%vc
+      !$ser data ua=FV_Atm(1)%ua
+      !$ser data va=FV_Atm(1)%va
       !$ser data mfxd_FV=FV_Atm(1)%mfx mfyd_FV=FV_Atm(1)%mfy cxd_FV=FV_Atm(1)%cx cyd_FV=FV_Atm(1)%cy
-      !$ser data diss_estd=FV_Atm(1)%diss_est
       !$ser off
 
 #ifdef RUN_GTFV3
